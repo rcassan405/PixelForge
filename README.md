@@ -32,3 +32,9 @@ HTML, CSS y JavaScript nativos. Los datos se guardan en el navegador cuando corr
 ## Versión 4
 
 Animación de hasta 24 fotogramas, reproducción FPS y exportación de spritesheet PNG.
+
+## Versión 5
+
+Reordenación y duplicación de fotogramas; el nuevo orden se aplica a la reproducción y spritesheet.
+
+Biblioteca de hasta 12 espacios locales: Lienzos y fotogramas. Carga y deshacer carga.
