@@ -28,3 +28,7 @@ HTML, CSS y JavaScript nativos. Los datos se guardan en el navegador cuando corr
 - Rotación de imagen y paleta personalizada persistente.
 - Líneas y formas compatibles con modo espejo.
 - Tema claro/oscuro independiente, con preferencia local.
+
+## Versión 4
+
+Animación de hasta 24 fotogramas, reproducción FPS y exportación de spritesheet PNG.
